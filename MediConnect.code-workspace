@@ -1,0 +1,47 @@
+{
+  "folders": [
+    {
+      "name": "🏥 MEDI CONNECT (Root)",
+      "path": ".",
+    },
+    {
+      "name": "⚙️ Backend (Express API — Port 5000)",
+      "path": "backend",
+    },
+    {
+      "name": "🌐 Frontend (React Vite — Port 3000)",
+      "path": "frontend",
+    },
+    {
+      "name": "🧠 NLP Engine (Python FastAPI — Port 8000)",
+      "path": "nlp-engine",
+    },
+  ],
+  "settings": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.tabSize": 2,
+    "files.autoSave": "onFocusChange",
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "workbench.colorTheme": "Dark+",
+    "explorer.confirmDelete": false,
+    "emmet.includeLanguages": {
+      "javascript": "javascriptreact",
+    },
+    "liveServer.settings.multiRootWorkspaceName": "🏥 MEDI CONNECT (Root)",
+  },
+  "extensions": {
+    "recommendations": [
+      "esbenp.prettier-vscode",
+      "dbaeumer.vscode-eslint",
+      "bradlc.vscode-tailwindcss",
+      "ms-python.python",
+      "ms-python.vscode-pylance",
+      "formulahendry.auto-rename-tag",
+      "christian-kohler.path-intellisense",
+      "ms-vscode.vscode-json",
+      "eamodio.gitlens",
+      "pkief.material-icon-theme",
+    ],
+  },
+}

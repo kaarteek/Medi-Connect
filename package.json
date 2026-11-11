@@ -1,0 +1,18 @@
+{
+  "name": "medi-connect",
+  "version": "1.0.0",
+  "description": "MEDI CONNECT — A Multilingual & Code-Mixed NLP Framework for Healthcare Queries",
+  "author": "Karteek",
+  "license": "MIT",
+  "scripts": {
+    "dev": "concurrently --names \"BACKEND,FRONTEND\" --prefix-colors \"red,blue\" \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && node src/server.js",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && node src/server.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

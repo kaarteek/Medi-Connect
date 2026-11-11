@@ -1,0 +1,76 @@
+# =============================================
+# MEDI CONNECT — .gitignore
+# =============================================
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+dist/
+build/
+
+# ⚠️ Environment / Secrets — NEVER commit these
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+backend/.env
+frontend/.env
+nlp-engine/.env
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# Keep .vscode for VS Code task shortcuts
+# .vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build output
+frontend/dist/
+frontend/build/
+
+# Python virtual environment
+nlp-engine/venv/
+nlp-engine/.venv/
+*.venv
+
+# Large ML model files (too big for GitHub)
+nlp-engine/models/saved/*.bin
+nlp-engine/models/saved/*.pt
+nlp-engine/models/saved/*.pkl
+nlp-engine/models/embeddings/*.faiss
+nlp-engine/models/embeddings/*.index
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+
+# Data — keep sample, ignore large raw CSVs
+nlp-engine/data/raw/*.csv
+
+# Coverage / Test artifacts
+coverage/
+.nyc_output/
+htmlcov/
+
+# Misc
+*.bak
+*.tmp
+*.orig
+
+# Deployment
+.vercel/
+.netlify/
