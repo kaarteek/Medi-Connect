@@ -4,7 +4,7 @@ services:
   # Free tier on Render: Unlimited bandwidth, global CDN, instant deployments
   # ============================================================================
   - type: web
-    name: medilingual-ai-frontend
+    name: medi-connect-frontend
     runtime: static
     rootDir: frontend
     buildCommand: npm install && npm run build
@@ -20,16 +20,16 @@ services:
         value: public, max-age=0, must-revalidate
     envVars:
       - key: VITE_API_URL
-        value: https://medilingual-backend.onrender.com/api
+        value: https://medi-connect-backend.onrender.com/api
       - key: VITE_NLP_URL
-        value: https://medilingual-nlp-engine.onrender.com/api
+        value: https://medi-connect-nlp-engine.onrender.com/api
 
   # ============================================================================
   # 2. Node.js Express Backend Service
   # Handles EHR exports, clinical session logging, and fallback triage
   # ============================================================================
   - type: web
-    name: medilingual-backend
+    name: medi-connect-backend
     runtime: node
     plan: free
     region: oregon
@@ -49,13 +49,15 @@ services:
         value: 1000
       - key: RATE_LIMIT_WINDOW_MS
         value: 900000
+      - key: NLP_SERVICE_URL
+        value: https://medi-connect-nlp-engine.onrender.com
 
   # ============================================================================
   # 3. Python FastAPI NLP Engine
   # Clinical NER, MuRIL / XLM-R Language Identification & FAISS RAG Retrieval
   # ============================================================================
   - type: web
-    name: medilingual-nlp-engine
+    name: medi-connect-nlp-engine
     runtime: python
     plan: free
     region: oregon

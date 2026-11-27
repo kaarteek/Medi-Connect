@@ -65,6 +65,23 @@ http://localhost:3000
 
 ---
 
+## ☁️ Deploy to Render (render.com)
+
+This repository includes a `render.yaml` Blueprint file for automatic, one-click multi-service deployment on **[Render.com](https://render.com/)**.
+
+### Deploy Steps:
+1. Log in to your [Render Dashboard](https://dashboard.render.com/).
+2. Click **New +** → Select **Blueprint**.
+3. Connect your GitHub repository: `https://github.com/kaarteek/Medi-Connect`.
+4. Render will automatically detect `render.yaml` and configure all 3 services:
+   - 🌐 **`medi-connect-frontend`** (Static Site - React 18 / Vite / Tailwind)
+   - ⚙️ **`medi-connect-backend`** (Node.js Express API - Port 10000)
+   - 🧠 **`medi-connect-nlp-engine`** (Python FastAPI Service - Port 10000)
+5. (Optional) In the backend service environment variables, add your MongoDB Atlas connection string (`MONGODB_URI`).
+6. Click **Apply** — Render builds and deploys everything automatically with free SSL! 🚀
+
+---
+
 ## 🖥️ Run in VS Code
 
 1. Double-click **`MediConnect.code-workspace`** to open in VS Code
