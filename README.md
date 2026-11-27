@@ -38,8 +38,8 @@
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/medi-connect.git
-cd medi-connect
+git clone https://github.com/kaarteek/Medi-Connect.git
+cd Medi-Connect
 ```
 
 ### 2. Setup Backend
