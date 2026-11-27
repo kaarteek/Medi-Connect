@@ -13,6 +13,7 @@
     "start": "cd backend && node src/server.js"
   },
   "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
     "concurrently": "^8.2.2"
   }
 }
